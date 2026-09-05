@@ -61,4 +61,7 @@ Total number of modes = V^2 / 2 = 4.91^2 / 2
 
 ---
 ## Tabulation
+<img width="1600" height="1295" alt="WhatsApp Image 2026-09-05 at 8 50 20 AM" src="https://github.com/user-attachments/assets/5c4c5c17-3d43-4a37-9555-f6e9c7f7742f" />
+
 ## Result
+Thus, the optical fiber modes studied successfully.
